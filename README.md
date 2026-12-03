@@ -1,7 +1,7 @@
 # Tokyo Afterhours
 
-Drive Tokyo Bay from Shinbashi through Hamamatsuchō and across Rainbow Bridge to Odaiba. The waterfront route is in development. [Play the current public version](https://tokyo-afterhours.artadams.chatgpt.site/)
+Drive from Shinbashi through Hamamatsuchō, cross Rainbow Bridge to Odaiba, and return to Shinbashi. The waterfront is the default map. You can also choose the compact arcade map from the start screen. [Play Tokyo Afterhours](https://tokyo-afterhours.artadams.chatgpt.site/)
 
 ## Driving checkpoints
 
-Each dated entry records what changed, where the build was driven, and which version you can play. Dates follow Tokyo time. [Browse the checkpoints](checkpoints/)
+We check for a release each day in Tokyo. An entry appears when a playable update ships and describes what changed and where we drove it. [Browse the release notes](checkpoints/)
